@@ -16,7 +16,6 @@ This is a **personal portfolio website** built using **HTML**, **CSS**, **JavaSc
 - HTML  
 - CSS  
 - JavaScript  
-- [GSAP (GreenSock Animation Platform)](https://greensock.com/gsap/)
 
 ## 🚀 Getting Started
 
