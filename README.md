@@ -1,11 +1,10 @@
 # 💼 Personal Portfolio Website
 
-This is a **personal portfolio website** built using **HTML**, **CSS**, **JavaScript**, and **GSAP** for smooth animations. It showcases my work, skills, and contact information in a visually engaging way.
+This is a **personal portfolio website** built using **HTML**, **CSS**, **JavaScript**. It showcases my work, skills, and contact information in a visually engaging way.
 
 ## ✨ Features
 
-- Home, About, Projects, and Contact sections  
-- Smooth scroll and entrance animations using GSAP  
+- Home, About, Projects, and Contact sections    
 - Responsive layout for mobile and desktop  
 - Interactive UI to engage visitors  
 - Easy-to-navigate structure for recruiters and clients
